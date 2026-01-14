@@ -31,6 +31,14 @@ class Emprestimo:
     
     def checarAtivo(self):
         if self.ativo:
-            return f"O livro -{self.livro.titulo}- esta emprestado."
+            return f"O livro -{self.livro.titulo}- nao esta emprestado."
         else:
-            return f"O livro -{self.livro.titulo}- não esta emprestado."
+            return f"O livro -{self.livro.titulo}- esta emprestado."
+        
+    def devolverLivro(self):
+        if self.ativo == True:
+            self.ativo = False
+            return f"O livro -{self.livro.titulo}- foi devolvido."
+        else:
+            pass
+
